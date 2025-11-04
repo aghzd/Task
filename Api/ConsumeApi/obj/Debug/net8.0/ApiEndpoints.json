@@ -1,0 +1,107 @@
+[
+  {
+    "ContainingType": "ConsumeApi.Controllers.Admin.CountryController",
+    "Method": "Create",
+    "RelativePath": "admin/api/Country/Create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "ConsumeApi.DTOs.Country.CountryCreateDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ConsumeApi.Controllers.Admin.CountryController",
+    "Method": "Delete",
+    "RelativePath": "admin/api/Country/Delete/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ConsumeApi.Controllers.Admin.CountryController",
+    "Method": "Edit",
+    "RelativePath": "admin/api/Country/Edit/({id})",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "ConsumeApi.DTOs.Country.CountryEditDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ConsumeApi.Controllers.Admin.CountryController",
+    "Method": "GetAll",
+    "RelativePath": "admin/api/Country/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ConsumeApi.Controllers.Admin.CountryController",
+    "Method": "GetById",
+    "RelativePath": "admin/api/Country/GetById",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ConsumeApi.Controllers.Client.CountryController",
+    "Method": "GetAll",
+    "RelativePath": "api/Country/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ConsumeApi.Controllers.Client.CountryController",
+    "Method": "GetById",
+    "RelativePath": "api/Country/GetById",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
